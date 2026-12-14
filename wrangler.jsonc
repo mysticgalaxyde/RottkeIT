@@ -15,5 +15,12 @@
     "directory": "./public",
     "binding": "ASSETS",
     "run_worker_first": true
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rottkeit-db",
+      "database_id": "2f5919da-29a5-47a7-a73e-3256da668580"
+    }
+  ]
 }
