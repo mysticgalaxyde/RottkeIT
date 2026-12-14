@@ -1,7 +1,19 @@
 {
   "name": "rottkeit",
   "compatibility_date": "2026-12-14",
+  "main": "worker.js",
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": true,
+  "routes": [
+    {
+      "pattern": "it.rottke-media.com",
+      "custom_domain": true
+    }
+  ],
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
   }
 }
